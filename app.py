@@ -10,6 +10,8 @@ from stacks.nudge_executor_stack import NudgeExecutorStack
 from stacks.ec2_stack import BastionEc2Stack
 from stacks.voice_proxy_stack import VoiceProxyEc2Stack
 
+import utils.transport
+import utils.session
 app = cdk.App()
 
 # -------------------------------------
