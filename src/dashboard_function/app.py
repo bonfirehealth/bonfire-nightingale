@@ -6,6 +6,8 @@ import boto3
 import psycopg2
 from jinja2 import Environment, FileSystemLoader
 
+import utils.transport
+import utils.session
 # --- Configuration ---
 DB_HOST = os.environ['DB_HOST']
 DB_PORT = os.environ['DB_PORT']
